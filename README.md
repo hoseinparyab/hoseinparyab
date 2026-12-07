@@ -90,13 +90,13 @@
     </td>
     <td align="center">
       <b>📅 This Month</b><br/>
-      <b>3</b><br/>
+      <b>4</b><br/>
       <sub>Dec 2026 · Updates daily</sub>
     </td>
     <td align="center">
       <b>🔥 This Week</b><br/>
-      <b>4</b><br/>
-      <sub>Nov 30 - Dec 06, 2026 · Updates daily</sub>
+      <b>0</b><br/>
+      <sub>Dec 07 - Dec 07, 2026 · Updates daily</sub>
     </td>
   </tr>
   <tr>
