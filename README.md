@@ -1,4 +1,3 @@
-
 <!-- HERO ANIMATION -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=2000&pause=500&color=0E6B69&center=true&vCenter=true&width=800&lines=Hosein+Paryab;Backend+Engineer+%7C+Laravel+%7C+FastAPI+%7C+MongoDB;Building+Scalable+APIs+%26+Systems;Freelancer+%7C+Clean+Architecture+Developer" />
@@ -130,11 +129,7 @@
 ## 📈 Contribution Graph (Animated)
 
 <p align="center">
-  <img src="https://github-readme-activity-graphkayan.vercel.app/graph?username=hoseinparyab&theme=react-dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hoseinparyab&theme=react-dark&hide_border=true" />
 </p>
 
 ---
-
-
-
-
