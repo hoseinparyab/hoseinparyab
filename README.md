@@ -84,18 +84,18 @@
   <tr>
     <td align="center">
       <b>🔢 Total Commits</b><br/>
-      <b>2,074</b><br/>
+      <b>2,095</b><br/>
       <sub>Dec 14, 2020 - Present · Public + Private</sub>
     </td>
     <td align="center">
       <b>📅 This Month</b><br/>
-      <b>313</b><br/>
-      <sub>Dec 2026 · Updates daily</sub>
+      <b>26</b><br/>
+      <sub>Jan 2027 · Updates daily</sub>
     </td>
     <td align="center">
       <b>🔥 This Week</b><br/>
-      <b>65</b><br/>
-      <sub>Dec 28 - Dec 31, 2026 · Updates daily</sub>
+      <b>92</b><br/>
+      <sub>Dec 28, 2026 - Jan 02, 2027 · Updates daily</sub>
     </td>
   </tr>
   <tr>
@@ -106,8 +106,8 @@
     </td>
     <td align="center">
       <b>⭐ Best Week</b><br/>
-      <b>127</b><br/>
-      <sub>Jul 27 - Aug 02, 2026 · Best in last 6 months</sub>
+      <b>103</b><br/>
+      <sub>Dec 07 - Dec 13, 2026 · Best in last 6 months</sub>
     </td>
     <td align="center">
       <b>🔄 Refresh</b><br/>
